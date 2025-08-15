@@ -1,0 +1,17 @@
+C:\Users\byaku\Desktop\BUSUH_Server\BUSUH_Server\bin\Debug\BUSUH_Server.exe.config
+C:\Users\byaku\Desktop\BUSUH_Server\BUSUH_Server\bin\Debug\BUSUH_Server.exe
+C:\Users\byaku\Desktop\BUSUH_Server\BUSUH_Server\bin\Debug\BUSUH_Server.pdb
+C:\Users\byaku\Desktop\BUSUH_Server\BUSUH_Server\obj\Debug\BUSUH_Server.csproj.AssemblyReference.cache
+C:\Users\byaku\Desktop\BUSUH_Server\BUSUH_Server\obj\Debug\BUSUH_Server.frmMain.resources
+C:\Users\byaku\Desktop\BUSUH_Server\BUSUH_Server\obj\Debug\BUSUH_Server.Properties.Resources.resources
+C:\Users\byaku\Desktop\BUSUH_Server\BUSUH_Server\obj\Debug\BUSUH_Server.csproj.GenerateResource.cache
+C:\Users\byaku\Desktop\BUSUH_Server\BUSUH_Server\obj\Debug\BUSUH_Server.csproj.CoreCompileInputs.cache
+C:\Users\byaku\Desktop\BUSUH_Server\BUSUH_Server\obj\Debug\BUSUH_Server.exe
+C:\Users\byaku\Desktop\BUSUH_Server\BUSUH_Server\obj\Debug\BUSUH_Server.pdb
+C:\Users\byaku\Desktop\BUSUH_Server\BUSUH_Server\obj\Debug\BUSUH_Server.exe.config
+C:\Users\byaku\Desktop\BUSUH_Server\BUSUH_Server\obj\Debug\BUSUH_Server.frmMantenimientoViajes.resources
+C:\Users\byaku\Desktop\BUSUH_Server\BUSUH_Server\obj\Debug\BUSUH_Server.Forms.frmAsientos.resources
+C:\Users\byaku\Desktop\BUSUH_Server\BUSUH_Server\bin\Debug\Newtonsoft.Json.dll
+C:\Users\byaku\Desktop\BUSUH_Server\BUSUH_Server\bin\Debug\Newtonsoft.Json.xml
+C:\Users\byaku\Desktop\BUSUH_Server\BUSUH_Server\obj\Debug\BUSUH_Server.Forms.frmSocketServer.resources
+C:\Users\byaku\Desktop\BUSUH_Server\BUSUH_Server\obj\Debug\BUSUH_Se.652A28A4.Up2Date
